@@ -1,7 +1,17 @@
-# Ethical Hacking Simulation
+# ethical-hacking-sim
 
-## Description
-Python scripts simulating basic ethical hacking techniques, including port scanning and banner grabbing.
+## Purpose
+Simulates ethical hacking techniques like port scanning and banner grabbing.
 
-## How to Run
-python ethical_scan.py
+## Features
+- Key features and functionalities of the project
+
+## Installation / Usage
+- How to install and run the project
+- Example usage if applicable
+
+## Tech Stack
+- Python, Libraries, Tools used
+
+## Notes
+- Any special notes or warnings
